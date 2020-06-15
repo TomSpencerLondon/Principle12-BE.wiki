@@ -1,13 +1,12 @@
-# The project uses [Airbnb JS Style Guide](https://github.com/airbnb/javascript).
+# The project uses [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html).
 
-## Configure in Webstorm
+## Configure in Intellij
 
+### Installing the coding style settings in Intellij
+Download the [intellij-java-google-style.xml](https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml) file from the official repo.
 
-1. Go to `Settings` -> `ESLint` and then click `Manual ESLint Configuration`
+#### Windows
+Under `File` -> `Settings` -> `Editor` -> `Code Style` , click on the little gear next to Scheme. Click on the `Import Scheme` and select the google-styleguide file as the current code style for the project. Finish it off by clicking Apply.
 
-1. After you do that specify the ESLint package to be `~/WebstormProjects/principel12-fe/node_modules/eslint` (the directory may not be the same, but you have to choose the one from the `node_modules)
-
-1. Then click the `Configuration File` and choose the only element in the dropdown. (it should be something like .../principle12-fe/.eslintrc.js)
-
-
-> **Pro Tip!:** You can change the `Reformat code` shortcut key and bind the same shortcut key to the `Fix ESLint Problems` so it automatically fixes on the reformat code.
+#### Mac
+Download it and go into `Preferences` -> `Editor` -> `Code Style`. Click on Manage and import the downloaded Style Setting file. Select GoogleStyle as a new coding style.
