@@ -21,7 +21,8 @@ Here are all the possible types:
 
 **Before submitting a pull request, please make sure the following is done:**
 
-* Run: `yarn prepush` to ensure tests are passing, formatting is aligned with the Airbnb code style, and building in production mode has no errors.
+* Run: `mvn test` and ensure tests are passing.
+* Run: `mvn install` to ensure project packages correctly.
 
 Rules: 
 * Pull requests should contain the GitHub issue (if there is one), or the Trello card task.
@@ -31,4 +32,4 @@ Rules:
 
 ## Code Style
 
-The project uses [Airbnb JS Style Guide](https://github.com/airbnb/javascript). You can follow [this guide](https://github.com/TomSpencerLondon/Principle12-FE/wiki/_new) on how to set it up on your Intellij.
+The project uses [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html). You can follow [this guide](https://github.com/codurance/Principle12-BE/wiki/Code-Style) on how to set it up on your Intellij.
